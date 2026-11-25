@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sade_kalsin"
+version = "0.1.0"
+description = "Quarterly audit that makes every layer of an agent codebase justify its existence, ranked by hot-spot score."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Sakir Cimen" }]
+keywords = ["code-audit", "technical-debt", "static-analysis", "kutai"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Topic :: Software Development :: Quality Assurance",
+]
+requires-python = ">=3.10"
+# Zero runtime deps beyond stdlib (uses tomllib from 3.11+; 3.10 falls back
+# to tomli only when consumed, which we avoid by reading pyproject.toml as
+# plain text-grep instead of TOML where possible).
+
+[project.urls]
+Homepage = "https://github.com/msakirc/sade-kalsin"
+Repository = "https://github.com/msakirc/sade-kalsin"
+Monorepo = "https://github.com/msakirc/kutai/tree/main/packages/sade_kalsin"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -7,7 +7,7 @@ name = "sade_kalsin"
 version = "0.1.0"
 description = "Quarterly audit that makes every layer of an agent codebase justify its existence, ranked by hot-spot score."
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-PolyForm-Strict-1.0.0"
 authors = [{ name = "Sakir Cimen" }]
 keywords = ["code-audit", "technical-debt", "static-analysis", "kutai"]
 classifiers = [
